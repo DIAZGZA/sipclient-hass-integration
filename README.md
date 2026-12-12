@@ -1,10 +1,23 @@
-# sipclient-hass-integration
+# SIP Client para Home Assistant
+
+**Integración SIP sobre WebRTC para Home Assistant**
+
+---
+
+> **📌 Créditos y Adaptación:**
+> Este repositorio es una **adaptación** del proyecto original **[sipclient-hass-integration](https://github.com/TECH7Fox/sipclient-hass-integration)** creado por **[@TECH7Fox](https://github.com/TECH7Fox)**. 
+> 
+> El trabajo original sentó las bases para la comunicación SIP sobre WebRTC en Home Assistant. Esta versión ha sido adaptada y modificada para [**explicar brevemente tu propósito: ej. mejorar la compatibilidad, añadir nuevas funcionalidades, actualizar dependencias, etc.**]. 
+> 
+> ¡Gracias a `TECH7Fox` por su excelente trabajo y por hacerlo de código abierto!
+
+---
 
 SIP Over WebRTC for Home Assistant
 
-This integration allows you to make and receive SIP calls from your Home Assistant dashboard using WebRTC.
-This way you don't need to setup SSL, forward ports or any other network configuring to make it work.
-It should just work, on any modern browser on any device. This also allows the use any PBX, not just Asterisk.
+Esta integración le permite realizar y recibir llamadas SIP desde el panel de Home Assistant mediante WebRTC.
+De esta manera, no necesita configurar SSL, reenviar puertos ni ninguna otra configuración de red para que funcione.
+Debería funcionar en cualquier navegador moderno y en cualquier dispositivo. Esto también permite el uso de cualquier PBX, no sólo Asterisk.
 
 [![Añadir repositorio a Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=DIAZGZA&repository=sipclient-hass-integration&category=integration)
 
